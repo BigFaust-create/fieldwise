@@ -9,7 +9,7 @@ Practical Claude plugins for people who run a small business on their own.
 Install in Claude Code:
 
 ```
-/plugin marketplace add <owner>/fieldwise
+/plugin marketplace add BigFaust-create/fieldwise
 /plugin install fieldwise-coach@fieldwise
 ```
 

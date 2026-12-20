@@ -29,3 +29,12 @@ Use first names only. Do not paste ID numbers, addresses or medical records. You
 ## License
 
 MIT
+
+## Install
+
+In Claude Code:
+
+```
+/plugin marketplace add BigFaust-create/fieldwise
+/plugin install fieldwise-coach@fieldwise
+```
