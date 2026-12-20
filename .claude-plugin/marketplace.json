@@ -1,15 +1,15 @@
 {
-  "name": "fieldwise",
+  "name": "coachlark",
   "owner": {
-    "name": "Fieldwise"
+    "name": "Coachlark"
   },
   "metadata": {
     "description": "Practical Claude plugins for solo business owners: fitness coaches first."
   },
   "plugins": [
     {
-      "name": "fieldwise-coach",
-      "source": "./plugins/fieldwise-coach",
+      "name": "coachlark-desk",
+      "source": "./plugins/coachlark-desk",
       "description": "Client intake, periodized programs and weekly check-ins for personal trainers and online fitness coaches."
     }
   ]

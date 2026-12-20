@@ -1,4 +1,4 @@
-# Fieldwise Coach Desk
+# Coachlark Desk
 
 Three skills that take the admin out of personal training and online fitness coaching, so the coach spends their time coaching. Every output is a draft: the coach reviews it and decides.
 
@@ -36,5 +36,5 @@ In Claude Code:
 
 ```
 /plugin marketplace add BigFaust-create/fieldwise
-/plugin install fieldwise-coach@fieldwise
+/plugin install coachlark-desk@coachlark
 ```
