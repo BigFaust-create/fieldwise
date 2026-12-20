@@ -1,0 +1,9 @@
+{
+  "name": "fieldwise-coach",
+  "displayName": "Fieldwise Coach Desk",
+  "version": "0.1.0",
+  "description": "Client intake, periodized program design and weekly check-ins for personal trainers and online fitness coaches. The coach stays in charge: every output is a draft for the coach to review.",
+  "author": { "name": "Fieldwise" },
+  "license": "MIT",
+  "keywords": ["fitness", "personal-training", "coaching", "strength", "program-design", "check-in"]
+}
