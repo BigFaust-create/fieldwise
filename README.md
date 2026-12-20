@@ -12,3 +12,7 @@ Install in Claude Code:
 /plugin marketplace add <owner>/fieldwise
 /plugin install fieldwise-coach@fieldwise
 ```
+
+## Pro version
+
+The full coaching back office (8 skills: onboarding, session planner, progress reports, retention radar, content engine and more): [Fieldwise Coach Desk Pro](https://adrienprenant.gumroad.com/l/coach-desk-pro).
