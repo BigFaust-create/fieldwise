@@ -11,6 +11,11 @@
       "name": "coachlark-desk",
       "source": "./plugins/coachlark-desk",
       "description": "Client intake, periodized programs and weekly check-ins for personal trainers and online fitness coaches."
+    },
+    {
+      "name": "coachlark-leads",
+      "source": "./plugins/coachlark-leads",
+      "description": "Turn DMs and enquiries into booked consultations for personal trainers and online fitness coaches."
     }
   ]
 }

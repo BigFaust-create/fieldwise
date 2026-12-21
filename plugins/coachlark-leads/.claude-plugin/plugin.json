@@ -1,0 +1,9 @@
+{
+  "name": "coachlark-leads",
+  "displayName": "Coachlark Leads",
+  "version": "0.1.0",
+  "description": "Turn DMs and enquiries into booked consultations: reply drafts, qualifying questions, discovery-call scripts and follow-ups for personal trainers and online fitness coaches. Every output is a draft the coach reviews.",
+  "author": { "name": "Coachlark" },
+  "license": "MIT",
+  "keywords": ["fitness", "personal-training", "coaching", "sales", "leads", "instagram"]
+}
