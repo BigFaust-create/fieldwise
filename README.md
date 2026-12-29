@@ -18,3 +18,8 @@ Install in Claude Code:
 ## Pro version
 
 The full coaching back office (8 skills: onboarding, session planner, progress reports, retention radar, content engine and more): [Coachlark Desk Pro](https://adrienprenant.gumroad.com/l/coach-desk-pro).
+
+## More for coaches
+
+- [Coach Business Tracker](https://adrienprenant.gumroad.com/l/coach-business-tracker): clients, check-ins, revenue, renewals and churn alerts in one spreadsheet (Excel + Google Sheets).
+- [The AI Back Office for Personal Trainers](https://adrienprenant.gumroad.com/l/ai-back-office-guide): a 14-page guide with copy-paste prompts and a weekly routine.
